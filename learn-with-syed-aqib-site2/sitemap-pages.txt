@@ -1,0 +1,11 @@
+about.html
+arabic-language.html
+blog.html
+book-trial.html
+contact.html
+courses.html
+how-it-works.html
+index.html
+islamic-studies.html
+kids-quran.html
+quran-tajweed.html
